@@ -1,0 +1,47 @@
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio files
+*.sln.DotSettings.user
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.cache
+
+# NuGet
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+
+# Local environment variables
+.env
+.env.local
+
+# IDE
+.DS_Store
+Thumbs.db
+
+# Test Results
+TestResults/
+
+# Visual Studio Code
+launch.json
+settings.json
+
+# Rider
+.idea/
+.idea_modules/
+*.iml
+*.iws
+*.ipr
