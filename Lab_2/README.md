@@ -21,7 +21,7 @@ Khong nen luu username/password truc tiep trong source code. Hay dat connection 
 Vi du password co ky tu `@` thi phai doi thanh `%40`.
 
 ```powershell
-$env:MONGODB_CONNECTION_STRING="mongodb+srv://manhduy:manhduy11%40@studentmanager.xcfnxen.mongodb.net/?appName=studentmanager"
+$env:MONGODB_CONNECTION_STRING="mongodb+srv://manhduy:password@studentmanager.xcfnxen.mongodb.net/?appName=studentmanager"
 dotnet run
 ```
 
